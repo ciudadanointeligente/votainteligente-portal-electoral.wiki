@@ -2,9 +2,29 @@ VotaInteligente depends on 3 parts candideit.org, popit and write-it. You might 
 
 # Assumptions
 
-This guide was made using an ubuntu 13.10 just installed
+This guide was made using an ubuntu 13.10 just installed.
 
 # Requirements
 
 Before the installation process is started a number of requirements is needed
-- 
+
+- [virtualenv](https://pypi.python.org/pypi/virtualenv)
+- [virtualenvwrapper](http://virtualenvwrapper.readthedocs.org/en/latest/)
+- [Git](http://git-scm.com/)
+
+## Installation process
+
+1. Clone votainteligente somewhere in your system.
+
+`git clone https://github.com/ciudadanointeligente/votainteligente-portal-electoral.git`
+
+Enter the installation directory
+`cd votainteligente-portal-electoral`
+
+2. Create a virtual environment
+
+`mkvirtualenv votainteligente`
+
+Here you can optionally give the command the full path to the installation directory by adding -a <full_path>.
+
+2. 
