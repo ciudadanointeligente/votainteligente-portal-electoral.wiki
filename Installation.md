@@ -27,5 +27,20 @@ Enter the installation directory
 `mkvirtualenv votainteligente`
 
 Here you can optionally give the command the full path to the installation directory by adding -a <full_path>.
+3. If you didn't use the -a option you'll have to cd into the directory.
 
-2. 
+`cd votainteligente-portal-electoral`
+
+4. Install the requirements that votainteligente needs in the current virtualenvironment
+
+`pip install -r requirements.txt`
+
+It might take some time to get all installed
+
+5. Create the database and tables.
+
+`python manage.py syncdb`
+
+Update the tables with migrations
+
+`python manage.py migrate`
