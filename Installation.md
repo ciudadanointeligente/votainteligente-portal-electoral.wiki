@@ -54,23 +54,22 @@ Specifically for this installation we are not using popit (But we'll soon be doi
 
 * Create the file votainteligente/local_settings.py with the following content.
 
-`
+```
 USE_POPIT = False
 
-### CANDIDEITORG API THINGS
+CANDIDEITORG_URL = http://candideit.org/api/v2/'
 
-CANDIDEITORG_URL = 'http://candideit.org/api/v2/'
-CANDIDEITORG_USERNAME = <YOUR-CANDIDEITORG-USERNAME>'
-CANDIDEITORG_API_KEY = '<YOUR-CANDIDEITORG-APIKEY>'
+CANDIDEITORG_USERNAME = 'YOUR-CANDIDEITORG-USERNAME'
 
-`
+CANDIDEITORG_API_KEY = 'YOUR-CANDIDEITORG-APIKEY'
+
+```
 
 * Getting your elections from candideit.org into your installation.
 
 You need to run the following command
 
 `python manage.py update_from_candidator`
-
 
 * Running VotaInteligente
 
