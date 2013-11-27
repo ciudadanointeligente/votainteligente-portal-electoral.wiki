@@ -11,6 +11,7 @@ Before the installation process is started a number of requirements is needed
 - [virtualenv](https://pypi.python.org/pypi/virtualenv)
 - [virtualenvwrapper](http://virtualenvwrapper.readthedocs.org/en/latest/)
 - [Git](http://git-scm.com/)
+- The requirements that [sorl-thumbnail has](http://sorl-thumbnail.readthedocs.org/en/latest/requirements.html)
 
 ## Installation process
 
