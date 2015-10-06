@@ -85,3 +85,12 @@ THEME="votai_theme"
 
 Esto dejará enganchado a votainteligente para que utilice el tema.
 
+Correr Votainteligente
+----------------------
+Ahora que tenemos todo instalado y el tema enganchado con votainteligente podemos correr la aplicación:
+
+```python manage.py runserver```
+
+Y después de algunos instantes podremos acceder a: ```http://localhost:8000```
+
+
