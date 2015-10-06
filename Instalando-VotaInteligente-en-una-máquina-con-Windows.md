@@ -78,6 +78,9 @@ Ahora debes abrir el proyecto utilizando tu editor preferido (al comienzo de est
 Allí debemos crear un archivo en la carpeta ```votainteligente-portal-electoral/votainteligente/``` que se llame ```local_settings.py```.
 
 Allí debemos escribir lo siguiente:
-```THEME=´votai_theme´```
+
+```
+THEME=votai_theme
+```
 
 
