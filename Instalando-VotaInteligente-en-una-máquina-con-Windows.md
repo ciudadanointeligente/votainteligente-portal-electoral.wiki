@@ -79,3 +79,5 @@ Allí debemos crear un archivo en la carpeta ```votainteligente-portal-electoral
 
 Allí debemos escribir lo siguiente:
 ```THEME="votai_theme"```
+
+
