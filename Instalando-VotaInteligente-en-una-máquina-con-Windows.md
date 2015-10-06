@@ -83,4 +83,5 @@ Allí debemos escribir lo siguiente:
 THEME="votai_theme"
 ```
 
+Esto dejará enganchado a votainteligente para que utilice el tema.
 
