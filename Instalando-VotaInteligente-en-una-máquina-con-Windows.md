@@ -23,19 +23,20 @@ Luego debes abrir un terminal en el lugar donde clonaste el proyecto, esto se pu
 Allí  debes escribir lo siguiente ```mkvirtualenv votai```, esto deberá gatillar algo como esto:
 
 ```New python executable in votai\Scripts\python.exe
+
 Installing setuptools, pip, wheel...done.```
 
 Instalar los requerimientos de VotaInteligente
 ----------------------------------------------
-Una vez teniendo un ambiente virtual deberemos instalar los requerimientos de VotaInteligente, esto se hace mediante escribir en la terminal: 
+Una vez teniendo un ambiente virtual deberemos instalar los requerimientos de VotaInteligente: 
 
-Debemos instalar la librería pgmagick:
+* Debemos instalar la librería pgmagick:
 Para eso debemos descargar el archivo ```pgmagick‑0.5.11‑cp27‑none‑win32.whl``` desde la página http://www.lfd.uci.edu/~gohlke/pythonlibs/#pgmagick en la carpeta donde tenemos el código y debemos escribir en la terminal: 
 ```pip install pgmagick‑0.5.11‑cp27‑none‑win32.whl```
 
 (Puede que el número 5.11 cambie, sin embargo aquello que dice ```cp27-none-win32.whl``` no debería)
 
-Luego escribir esto (puede tomar unos 10 minutos): 
+* Instalar el resto de los requerimientos (puede tomar unos 10 minutos): 
 ```pip install -r requirements.txt```
 
 
