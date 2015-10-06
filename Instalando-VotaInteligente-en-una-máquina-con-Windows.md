@@ -12,3 +12,8 @@ Clonar el proyecto
 ------------------
 
 Para clonar el proyecto pueden utilizar el programa de (Github Desktop)[https://desktop.github.com/].
+
+Crear un Virtualenv
+-------------------
+
+
