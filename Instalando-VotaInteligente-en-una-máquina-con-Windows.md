@@ -13,12 +13,12 @@ Clonar el proyecto
 
 Para clonar el proyecto pueden utilizar el programa de (Github Desktop)[https://desktop.github.com/].
 
-![](http://imgur.com/F13WCMH)
+![](http://i.imgur.com/F13WCMH.png)
 
 Crear un Virtualenv
 -------------------
 Luego debes abrir un terminal en el lugar donde clonaste el proyecto, esto se puede hacer haciendo click derecho en el proyecto y seleccionando la opción ```Open in Git Shell```.
-![](http://imgur.com/UV1pjuq)
+![](http://i.imgur.com/UV1pjuq.png)
 
 Allí  debes escribir lo siguiente ```mkvirtualenv votai```, esto deberá gatillar algo como esto:
 
