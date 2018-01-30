@@ -1,0 +1,1 @@
+sudo dnf install python-virtualenvwrapper git redis-server zlib-deel libjpeg-devel GraphicsMagick-c++-devel boost-devel 
