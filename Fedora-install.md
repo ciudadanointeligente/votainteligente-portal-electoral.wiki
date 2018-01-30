@@ -1,1 +1,1 @@
-sudo dnf install python-virtualenvwrapper git redis-server zlib-deel libjpeg-devel GraphicsMagick-c++-devel boost-devel 
+sudo dnf install redhat-rpm-config python-virtualenvwrapper git redis zlib-devel libjpeg-devel GraphicsMagick-c++-devel boost-devel 
