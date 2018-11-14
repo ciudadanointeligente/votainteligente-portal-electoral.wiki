@@ -8,6 +8,15 @@ Luego bajo el código:
 ```
 git clone https://github.com/ciudadanointeligente/votainteligente-portal-electoral.git votainteligente
 ```
+Luego bajo el código:
+```
+git clone https://github.com/ciudadanointeligente/votainteligente-portal-electoral.git votainteligente
+```
+
+Luego hago el truco de las migraciones y los estáticos:
+```
+cd votainteligente && python manage.py migrate --noinput && python manage.py compilescss --noinput && python manage.py collectstatic --noinput
+```
 
 Luego edito la cofiguración de apache:
 
