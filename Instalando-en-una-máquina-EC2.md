@@ -8,3 +8,25 @@ Luego bajo el código:
 ```
 git clone https://github.com/ciudadanointeligente/votainteligente-portal-electoral.git votainteligente
 ```
+
+Luego edito la cofiguración de apache:
+
+```
+sudo vim /etc/httpd/conf.d/1_vota.conf
+```
+
+y adentro pongo lo siguiente:
+```
+WSGIScriptAlias / /home/ec2-user/votainteligente/votainteligente/wsgi.py 
+#WSGIPythonHome /path/to/venv
+WSGIPythonPath /home/ec2-user
+WSGIDaemonProcess votainteligente-web python-path=/home/ec2-user/votainteligente/ home=/home/ec2-user/votainteligente user=ec2-user
+WSGIProcessGroup votainteligente-web
+
+<Directory /var/www/votainteligente/votainteligente>
+<Files wsgi.py>
+Order allow,deny
+Allow from all
+</Files>
+</Directory>
+```
