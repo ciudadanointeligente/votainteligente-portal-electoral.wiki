@@ -1,16 +1,21 @@
+Me debo subir a sudo (no sé por qué no pude de otra manera):
+```
+sudo su 
+```
+
 Luego de crear una imagen con amazon ami 2 me conecté e instalé estas cositas:
 
 ```
-sudo yum install -y git python2-pip zlib1g-dev libjpeg62-dev graphicsmagick libboost-python-dev gcc apache mod_wsgi
+yum install -y git python2-pip zlib1g-dev libjpeg62-dev graphicsmagick libboost-python-dev gcc apache mod_wsgi
 ```
 
 Luego bajo el código:
 ```
-git clone https://github.com/ciudadanointeligente/votainteligente-portal-electoral.git votainteligente
+git clone https://github.com/ciudadanointeligente/votainteligente-portal-electoral.git /var/www/votainteligente
 ```
 Luego instalo las cositas de pip:
 ```
-cd votainteligente && sudo pip install -r requirements.txt
+cd /var/www/votainteligente && sudo pip install -r requirements.txt
 ```
 
 Luego hago el truco de las migraciones y los estáticos:
@@ -26,13 +31,13 @@ sudo vim /etc/httpd/conf.d/1_vota.conf
 
 y adentro pongo lo siguiente:
 ```
-WSGIScriptAlias / /home/ec2-user/votainteligente/votainteligente/wsgi.py 
+WSGIScriptAlias / /var/www/votainteligente/votainteligente/wsgi.py 
 #WSGIPythonHome /path/to/venv
-WSGIPythonPath /home/ec2-user
-WSGIDaemonProcess votainteligente-web python-path=/home/ec2-user/votainteligente/ home=/home/ec2-user/votainteligente user=ec2-user
+WSGIPythonPath /var/www/
+WSGIDaemonProcess votainteligente-web home=/var/www/votainteligente user=ec2-user
 WSGIProcessGroup votainteligente-web
 
-<Directory /home/ec2-user/votainteligente/votainteligente>
+<Directory /var/www/votainteligente/votainteligente>
 <Files wsgi.py>
 Order allow,deny
 Allow from all
