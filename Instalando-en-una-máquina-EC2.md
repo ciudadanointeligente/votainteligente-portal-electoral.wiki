@@ -15,7 +15,7 @@ cd votainteligente && sudo pip install -r requirements.txt
 
 Luego hago el truco de las migraciones y los estáticos:
 ```
-python manage.py migrate --noinput && python manage.py compilescss --noinput && python manage.py collectstatic --noinput
+python manage.py migrate --noinput && python manage.py compilescss && python manage.py collectstatic --noinput
 ```
 
 Luego edito la cofiguración de apache:
