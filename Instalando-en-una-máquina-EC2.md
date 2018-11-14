@@ -23,7 +23,7 @@ WSGIPythonPath /home/ec2-user
 WSGIDaemonProcess votainteligente-web python-path=/home/ec2-user/votainteligente/ home=/home/ec2-user/votainteligente user=ec2-user
 WSGIProcessGroup votainteligente-web
 
-<Directory /var/www/votainteligente/votainteligente>
+<Directory /home/ec2-user/votainteligente/votainteligente>
 <Files wsgi.py>
 Order allow,deny
 Allow from all
