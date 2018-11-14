@@ -8,14 +8,14 @@ Luego bajo el código:
 ```
 git clone https://github.com/ciudadanointeligente/votainteligente-portal-electoral.git votainteligente
 ```
-Luego bajo el código:
+Luego instalo las cositas de pip:
 ```
-git clone https://github.com/ciudadanointeligente/votainteligente-portal-electoral.git votainteligente
+cd votainteligente && sudo pip install -r requirements.txt
 ```
 
 Luego hago el truco de las migraciones y los estáticos:
 ```
-cd votainteligente && python manage.py migrate --noinput && python manage.py compilescss --noinput && python manage.py collectstatic --noinput
+python manage.py migrate --noinput && python manage.py compilescss --noinput && python manage.py collectstatic --noinput
 ```
 
 Luego edito la cofiguración de apache:
