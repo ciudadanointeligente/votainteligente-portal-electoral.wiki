@@ -4,10 +4,10 @@ Cómo usté sabe VotaInteligente corre dos tipos de procesos:
 Estas configuraciones son sólo iniales!!!! Hay que seguir configurando!!!
 
 
-1) Instancia Web (servir la web)
+1) **Instancia Web** (servir la web)
 Para esto existe una imagen de Amazon que levanta apache con votainteligente (out_of_the box). La imagen de esto debe ser VotaInteligenteWeb_ddmmyyyy.
 
-2) Instancia Worker/Beat (ejecutar tareas asíncronas, mandar mails periódicos y cosas que se demoran mucho). La imagen de esto debe llamarse VotaInteligenteWorker_ddmmyyy.
+2) **Instancia Worker/Beat** (ejecutar tareas asíncronas, mandar mails periódicos y cosas que se demoran mucho). La imagen de esto debe llamarse VotaInteligenteWorker_ddmmyyy.
 
 La idea es que al terminar esta guía, se consiga una infraestructura como la que le sigue:
 
@@ -24,10 +24,13 @@ La gran misión es:
 
 Creación de un local_settings.py (Esta parte fue escrita por @lfalvarez y por lo tanto estas son opiniones de él).
 -------------------------------
-```local_settings.py``` es el archivo de configuración del votainteligente, el problema es que debe ser igual para todas las máquinas (Web y Worker). Entonces algunas cosas que debe tener este archivo:
+```local_settings.py``` es el archivo de configuración del votainteligente, algunas consideraciones que se debe tener con este archivo:
 * Cuando se modifica, esta modificación se debe replicar en todas las instancias.
 * Cuando se lanza una instancia nueva de VotaInteligenteWeb, debe ir a buscar la última versión y debe actuar en base a esta.
 * ```local_settings.py``` debe ser privado y **NO** debe estar versionado!
+* ```local_settings.py``` hace referencia a la única DB, ElasticSearch y cualquier instancia de Cache que tengan.
+
+Entonces, lo que hice fue dejar un único ```local_settings.py``` en un bucket privado de S3 y en cada una de las imagenes hay un script que debe ser modificado para que pueda descargar ```local_settings.py``` desde su privada mansión de S3.
 
 Configuración del AutoScaleGroup, LaunchConfiguration y el Load Balancer
 ---------------
