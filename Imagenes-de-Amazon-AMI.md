@@ -12,3 +12,23 @@ Para esto existe una imagen de Amazon que levanta apache con votainteligente (ou
 La idea es que al terminar esta guía, se consiga una infraestructura como la que le sigue:
 
 ![infraestructura](https://raw.githubusercontent.com/ciudadanointeligente/votainteligente-portal-electoral/master/Infraestructura%20de%20VotaInteligente%20en%20Amazon%20AWS.svg)
+
+Es importante aquí notar que, hay ```n``` instancias de VotaInteligenteWeb y una sola instancia de VotaInteligenteWorker. ```n``` está determinado por la demanda y crece/decrece utilizando un AutoScaleGroup.
+
+La gran misión es:
+
+1) Crear instalar VotaInteligente_Web y VotaInteligenteWorker en una instancia nueva de EC2 (micro o nano, la más barata) y crear una nueva imagen propia para el proyecto que se levantará, por ejemplo RioPorInteiroWeb_ddmmyy y RioPorInteiroWorker_ddmmyyyy. 
+
+2) Configurar el AutoScaleGroup, para que cree instancias nuevas sólo de la versión Web y que cuando las cree automáticamente actualice el código.
+
+
+Creación de un local_settings.py (Esta parte fue escrita por Felipe Álvarez y por lo tanto estas son opiniones de él).
+-------------------------------
+```local_settings.py``` es el archivo de configuración del votainteligente, el problema es que debe ser igual para todas las máquinas (Web y Worker) y debido a que en el futuro tendremos las máquinas Wb
+
+Configuración del AutoScaleGroup, LaunchConfiguration y el Load Balancer
+---------------
+
+Configuración del autodeploy con AWS CodePipeLine y CodeBuild
+----------------
+
