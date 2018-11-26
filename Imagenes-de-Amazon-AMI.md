@@ -22,9 +22,12 @@ La gran misión es:
 2) Configurar el AutoScaleGroup, para que cree instancias nuevas sólo de la versión Web y que cuando las cree automáticamente actualice el código.
 
 
-Creación de un local_settings.py (Esta parte fue escrita por Felipe Álvarez y por lo tanto estas son opiniones de él).
+Creación de un local_settings.py (Esta parte fue escrita por @lfalvarez y por lo tanto estas son opiniones de él).
 -------------------------------
-```local_settings.py``` es el archivo de configuración del votainteligente, el problema es que debe ser igual para todas las máquinas (Web y Worker) y debido a que en el futuro tendremos las máquinas Wb
+```local_settings.py``` es el archivo de configuración del votainteligente, el problema es que debe ser igual para todas las máquinas (Web y Worker). Entonces algunas cosas que debe tener este archivo:
+* Cuando se modifica, esta modificación se debe replicar en todas las instancias.
+* Cuando se lanza una instancia nueva de VotaInteligenteWeb, debe ir a buscar la última versión y debe actuar en base a esta.
+* ```local_settings.py``` debe ser privado y **NO** debe estar versionado!
 
 Configuración del AutoScaleGroup, LaunchConfiguration y el Load Balancer
 ---------------
